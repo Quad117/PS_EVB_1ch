@@ -82,7 +82,7 @@ GenerateClassCluster=0
 DocumentUniqueId=TDPKPYST
 
 [Document3]
-DocumentPath=..\Pitust_MS_Altium\PITUST_MS.SchLib
+DocumentPath=..\..\gf\ad_libs\components\SDR0604-220YL\SDR0604-220YL.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -96,10 +96,10 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=OSJFVURG
+DocumentUniqueId=
 
 [Document4]
-DocumentPath=..\Pitust_MS_Altium\Pitust_MS.PcbLib
+DocumentPath=..\..\gf\ad_libs\components\SDR0805-330KL\SDR0805-330KL.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -113,10 +113,10 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=QLHOCXHX
+DocumentUniqueId=
 
 [Document5]
-DocumentPath=..\..\ad_libs\components\SDR0604-220YL\SDR0604-220YL.PcbLib
+DocumentPath=..\..\gf\ad_libs\components\TPS26600PWPR\TPS26600PWPR.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -133,41 +133,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document6]
-DocumentPath=..\..\ad_libs\components\SDR0805-330KL\SDR0805-330KL.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document7]
-DocumentPath=..\..\ad_libs\components\TPS26600PWPR\TPS26600PWPR.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document8]
-DocumentPath=..\..\ad_libs\components\TPS560430XDBVR\TPS560430XDBVR.PcbLib
+DocumentPath=..\..\gf\ad_libs\components\TPS560430XDBVR\TPS560430XDBVR.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -183,8 +149,8 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=HBXNHHJN
 
-[Document9]
-DocumentPath=..\..\ad_libs\components\MAX1852-3\MAX1852-3.PcbLib
+[Document7]
+DocumentPath=..\..\gf\ad_libs\components\MAX1852-3\MAX1852-3.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
